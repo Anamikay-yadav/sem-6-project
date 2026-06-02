@@ -1,0 +1,9 @@
+body{font-family:Inter, system-ui, Arial; margin:0; padding:0}
+.app header{background:#0f172a;color:white;padding:12px}
+.app main{display:flex;gap:16px;padding:16px}
+.left{flex:1}
+.right{width:360px}
+.arvr-container{background:white;padding:12px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+.predict-panel{background:white;padding:12px;border-radius:8px}
+button{margin-top:8px;padding:8px 12px}
+.result{margin-top:12px}
